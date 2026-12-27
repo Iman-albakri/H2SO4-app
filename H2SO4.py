@@ -110,7 +110,7 @@ def find_concentration(measured_rho, T=20.0):
   )
 
 
-st.title("🧪 حاسبة خواص حمض الكبريتيك (H₂SO₄)")
+st.title("🧪 حاسبة خواص حمض الكبريت (H₂SO₄)")
 st.caption("نموذج PCHIP الحراري والتركيزي (0% - 100%)")
 st.markdown("**Developed by:Dr.Iman Mostafa Albakri**")
 
