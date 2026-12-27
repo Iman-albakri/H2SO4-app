@@ -4,7 +4,7 @@ from scipy.interpolate import PchipInterpolator
 from scipy.optimize import brentq
 import streamlit as st
 
-st.set_page_config(page_title="حاسبة خواص حمض الكبريتيك", layout="centered")
+st.set_page_config(page_title="حاسبة خواص حمض الكبريت", layout="centered")
 
 MW_H2SO4 = 98.079
 rho1_20, rho2_20 = 1.8305, 0.99823
