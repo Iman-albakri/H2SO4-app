@@ -112,6 +112,7 @@ def find_concentration(measured_rho, T=20.0):
 
 st.title("🧪 حاسبة خواص حمض الكبريتيك (H₂SO₄)")
 st.caption("نموذج PCHIP الحراري والتركيزي (0% - 100%)")
+st.markdown("**Developed by:Dr.Iman Mostafa Albakri**")
 
 mode = st.radio(
     "اختر طريقة الإدخال:",
@@ -157,6 +158,7 @@ rho_mix, rho_ideal, rho_E, molarity, normality, molality, g_per_L = (
 )
 
 st.divider()
+st.caption("@ Dr.Albakri")
 c1, c2, c3 = st.columns(3)
 c1.metric("التركيز المئوي", f"{w1*100:.2f} %")
 c2.metric("الكثافة الفعلية (ρ)", f"{rho_mix:.5f} g/cm³")
