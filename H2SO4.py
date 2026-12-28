@@ -85,7 +85,7 @@ def calculate_properties(w1, T=20.0):
   alpha_mix = float(alpha_pchip(w1))
   rho_T = rho_20 - alpha_mix * (T - 20.0)
   rho1_T = rho1_20 - 0.00102 * (T - 20.0)
-  rho_2_T = (
+  rho2_T = (
     999.83952 + 16.945176*T - 7.9870401e-3*T**2
     - 46.170461e-6*T**3 + 105.56302e-9*T**4 - 280.54253e-12*T**5
 ) / (1 + 16.897850e-3*T) / 1000.0
